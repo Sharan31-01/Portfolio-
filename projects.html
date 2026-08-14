@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Alex Rivera, Full-Stack Developer</title>
+  <meta name="description" content="Case studies of selected projects by Alex Rivera, including accessible dashboards, booking platforms, and open-source component libraries." />
+  <meta name="author" content="Alex Rivera" />
+  <link rel="canonical" href="https://www.alexrivera.dev/projects.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects — Alex Rivera" />
+  <meta property="og:description" content="Case studies of selected projects by full-stack developer Alex Rivera." />
+  <meta property="og:url" content="https://www.alexrivera.dev/projects.html" />
+  <meta property="og:image" content="https://www.alexrivera.dev/assets/og-cover.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects — Alex Rivera" />
+  <meta name="twitter:description" content="Case studies of selected projects by full-stack developer Alex Rivera." />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper site-header__inner">
+      <a class="brand" href="index.html">
+        Alex Rivera <span class="brand__mark">DEV</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Case files</p>
+        <h1 id="projects-heading">Selected projects</h1>
+        <p class="hero__lede">
+          A working sample of recent projects. Each entry includes the
+          problem, the approach, and the measurable outcome &mdash; the
+          same way I'd walk through it in a conversation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Project case studies">
+      <div class="wrapper">
+        <div class="card-grid">
+
+          <article class="spec-card" id="northwind-analytics-dashboard" tabindex="-1">
+            <p class="spec-card__index">Spec 01 &middot; 2023&ndash;2024</p>
+            <h2>Northwind Analytics Dashboard</h2>
+            <p class="spec-card__desc">
+              <strong>Problem:</strong> the existing dashboard was
+              unusable with a keyboard and scored 61 on Lighthouse
+              accessibility, blocking a public-sector contract.
+              <br /><br />
+              <strong>Approach:</strong> rebuilt the component layer with
+              semantic markup, managed focus order, and ARIA live regions
+              for real-time chart updates.
+              <br /><br />
+              <strong>Outcome:</strong> accessibility score rose to 98,
+              and task completion time for all users dropped 40%.
+            </p>
+            <ul class="spec-card__meta">
+              <li>React</li>
+              <li>D3.js</li>
+              <li>WCAG 2.2 AA</li>
+              <li>NVDA tested</li>
+            </ul>
+            <a class="spec-card__link" href="https://github.com/alexrivera" target="_blank" rel="noopener noreferrer">
+              View repository <span class="visually-hidden">for Northwind Analytics Dashboard (opens in a new tab)</span>
+            </a>
+          </article>
+
+          <article class="spec-card" id="harbor-booking-platform" tabindex="-1">
+            <p class="spec-card__index">Spec 02 &middot; 2020&ndash;2023</p>
+            <h2>Harbor Booking Platform</h2>
+            <p class="spec-card__desc">
+              <strong>Problem:</strong> a marina operator's paper booking
+              process couldn't scale past a single season.
+              <br /><br />
+              <strong>Approach:</strong> designed and built a multi-step
+              booking flow with inline validation, clear error recovery,
+              and full keyboard support end to end.
+              <br /><br />
+              <strong>Outcome:</strong> processed 40,000+ bookings in the
+              first season with a support-ticket rate under 1%.
+            </p>
+            <ul class="spec-card__meta">
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>Stripe</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <a class="spec-card__link" href="https://github.com/alexrivera" target="_blank" rel="noopener noreferrer">
+              View repository <span class="visually-hidden">for Harbor Booking Platform (opens in a new tab)</span>
+            </a>
+          </article>
+
+          <article class="spec-card" id="fieldnote-component-library" tabindex="-1">
+            <p class="spec-card__index">Spec 03 &middot; 2022&ndash;Present</p>
+            <h2>Fieldnote Component Library</h2>
+            <p class="spec-card__desc">
+              <strong>Problem:</strong> three product teams were each
+              rebuilding the same inaccessible form controls.
+              <br /><br />
+              <strong>Approach:</strong> authored an open-source,
+              ARIA-authoring-practices-compliant component library with
+              Storybook documentation and automated axe-core testing in CI.
+              <br /><br />
+              <strong>Outcome:</strong> adopted by all three teams,
+              cutting new-feature build time by roughly a third.
+            </p>
+            <ul class="spec-card__meta">
+              <li>TypeScript</li>
+              <li>Storybook</li>
+              <li>axe-core</li>
+              <li>Design tokens</li>
+            </ul>
+            <a class="spec-card__link" href="https://github.com/alexrivera" target="_blank" rel="noopener noreferrer">
+              View repository <span class="visually-hidden">for Fieldnote Component Library (opens in a new tab)</span>
+            </a>
+          </article>
+
+          <article class="spec-card" id="lighthouse-audit-toolkit" tabindex="-1">
+            <p class="spec-card__index">Spec 04 &middot; 2021</p>
+            <h2>Lighthouse Audit Toolkit</h2>
+            <p class="spec-card__desc">
+              <strong>Problem:</strong> manual accessibility audits before
+              releases were slow and inconsistent across teams.
+              <br /><br />
+              <strong>Approach:</strong> built a CLI wrapper around
+              Lighthouse and axe-core that runs in CI and posts results as
+              PR comments.
+              <br /><br />
+              <strong>Outcome:</strong> reduced pre-release audit time from
+              two days to under an hour.
+            </p>
+            <ul class="spec-card__meta">
+              <li>Node.js</li>
+              <li>Lighthouse CI</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <a class="spec-card__link" href="https://github.com/alexrivera" target="_blank" rel="noopener noreferrer">
+              View repository <span class="visually-hidden">for Lighthouse Audit Toolkit (opens in a new tab)</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink" aria-labelledby="projects-cta-heading">
+      <div class="wrapper">
+        <h2 id="projects-cta-heading">Have something similar in mind?</h2>
+        <p>I'm currently taking on new projects for Q4 2026.</p>
+        <a class="btn btn--solid" href="contact.html">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper site-footer__inner">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. Built with semantic HTML5.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></li>
+          <li><a href="https://github.com/alexrivera">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

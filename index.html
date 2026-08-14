@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Alex Rivera is a full-stack developer specializing in accessible, performant web applications. Explore selected projects, experience, and ways to get in touch." />
+  <meta name="keywords" content="Alex Rivera, full-stack developer, web developer portfolio, accessible web design, front-end engineer" />
+  <meta name="author" content="Alex Rivera" />
+  <link rel="canonical" href="https://www.alexrivera.dev/" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alex Rivera — Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Full-stack developer building accessible, performant web applications. Browse projects, experience, and contact details." />
+  <meta property="og:url" content="https://www.alexrivera.dev/" />
+  <meta property="og:image" content="https://www.alexrivera.dev/assets/og-cover.jpg" />
+  <meta property="og:site_name" content="Alex Rivera — Portfolio" />
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alex Rivera — Full-Stack Developer Portfolio" />
+  <meta name="twitter:description" content="Full-stack developer building accessible, performant web applications." />
+  <meta name="twitter:image" content="https://www.alexrivera.dev/assets/og-cover.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Structured data for SEO (Person schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex rivera",
+    "url": "https://www.alexrivera.dev/",
+    "jobTitle": "Full-Stack Developer",
+    "sameAs": [
+      "https://github.com/alexrivera",
+      "https://www.linkedin.com/in/alexrivera",
+      "https://twitter.com/alexrivera"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper site-header__inner">
+      <a class="brand" href="index.html">
+        Alex Rivera <span class="brand__mark">DEV</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__corner hero__corner--tl" aria-hidden="true"></div>
+      <div class="hero__corner hero__corner--br" aria-hidden="true"></div>
+      <div class="wrapper hero__inner">
+        <p class="eyebrow">Rev. 04 — Full-Stack Developer</p>
+        <h1 id="hero-heading">I build web systems that hold up under real use.</h1>
+        <p class="hero__lede">
+          I'm Alex Rivera, a developer focused on accessible, well-engineered
+          interfaces &mdash; the kind that work for every visitor, on every
+          device, the first time and every time after.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="projects.html">View selected work</a>
+          <a class="btn" href="contact.html">Start a conversation</a>
+        </div>
+
+        <dl class="hero__meta">
+          <div>
+            <dt>Based in</dt>
+            <dd>Remote &mdash; UTC&minus;5</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Accessible front-end systems</dd>
+          </div>
+          <div>
+            <dt>Experience</dt>
+            <dd>7 years in production</dd>
+          </div>
+          <div>
+            <dt>Available</dt>
+            <dd>Open to new projects</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Featured work -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="wrapper">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Selected specimens</p>
+            <h2 id="featured-heading">Featured work</h2>
+          </div>
+          <a class="btn" href="projects.html">See all projects</a>
+        </div>
+
+        <div class="card-grid">
+          <article class="spec-card">
+            <p class="spec-card__index">Spec 01</p>
+            <h3>Northwind Analytics Dashboard</h3>
+            <p class="spec-card__desc">
+              A real-time reporting dashboard rebuilt for keyboard and
+              screen-reader users, cutting task completion time by 40%.
+            </p>
+            <ul class="spec-card__meta">
+              <li>React</li>
+              <li>D3.js</li>
+              <li>WCAG 2.2 AA</li>
+            </ul>
+            <a class="spec-card__link" href="projects.html#northwind-analytics-dashboard">
+              Read the case study <span class="visually-hidden">for Northwind Analytics Dashboard</span>
+            </a>
+          </article>
+
+          <article class="spec-card">
+            <p class="spec-card__index">Spec 02</p>
+            <h3>Harbor Booking Platform</h3>
+            <p class="spec-card__desc">
+              An accessible, multi-step booking flow with inline validation
+              and a fully tab-navigable checkout for a marina operator.
+            </p>
+            <ul class="spec-card__meta">
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>Stripe</li>
+            </ul>
+            <a class="spec-card__link" href="projects.html#harbor-booking-platform">
+              Read the case study <span class="visually-hidden">for Harbor Booking Platform</span>
+            </a>
+          </article>
+
+          <article class="spec-card">
+            <p class="spec-card__index">Spec 03</p>
+            <h3>Fieldnote Component Library</h3>
+            <p class="spec-card__desc">
+              An open-source, ARIA-compliant component library adopted by
+              three internal product teams to standardize accessible UI.
+            </p>
+            <ul class="spec-card__meta">
+              <li>TypeScript</li>
+              <li>Storybook</li>
+              <li>Design tokens</li>
+            </ul>
+            <a class="spec-card__link" href="projects.html#fieldnote-component-library">
+              Read the case study <span class="visually-hidden">for Fieldnote Component Library</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="section section--ink" aria-labelledby="approach-heading">
+      <div class="wrapper">
+        <p class="eyebrow">How I work</p>
+        <h2 id="approach-heading">Standards aren't a checklist &mdash; they're the foundation.</h2>
+        <p class="hero__lede">
+          Every project starts from semantic markup and accessible defaults,
+          not a retrofit. That discipline tends to produce sites that are
+          also faster, easier to maintain, and better ranked.
+        </p>
+        <ul class="skills-grid">
+          <li>
+            <strong>Semantic HTML5</strong>
+            Structured with landmark elements so assistive tech and search
+            engines both understand the page the same way a person does.
+          </li>
+          <li>
+            <strong>WCAG 2.2 AA</strong>
+            Keyboard-first interaction, verified color contrast, and tested
+            screen-reader announcements on every interactive component.
+          </li>
+          <li>
+            <strong>Performance</strong>
+            Lean CSS, deferred scripts, and optimized assets so pages load
+            fast on constrained connections.
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper site-footer__inner">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. Built with semantic HTML5.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></li>
+          <li><a href="https://github.com/alexrivera">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

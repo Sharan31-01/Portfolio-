@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Alex Rivera, Full-Stack Developer</title>
+  <meta name="description" content="Learn about Alex Rivera's background, experience, and technical skills as a full-stack developer specializing in accessible web applications." />
+  <meta name="author" content="Alex Rivera" />
+  <link rel="canonical" href="https://www.alexrivera.dev/about.html" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="About — Alex Rivera" />
+  <meta property="og:description" content="Background, experience, and skills of full-stack developer Alex Rivera." />
+  <meta property="og:url" content="https://www.alexrivera.dev/about.html" />
+  <meta property="og:image" content="https://www.alexrivera.dev/assets/og-cover.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About — Alex Rivera" />
+  <meta name="twitter:description" content="Background, experience, and skills of full-stack developer Alex Rivera." />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Alex Rivera",
+      "jobTitle": "Full-Stack Developer",
+      "url": "https://www.alexrivera.dev/about.html"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper site-header__inner">
+      <a class="brand" href="index.html">
+        Alex Rivera <span class="brand__mark">DEV</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="about-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Profile</p>
+        <h1 id="about-heading">About Alex Rivera</h1>
+        <p class="hero__lede">
+          I'm a full-stack developer with seven years of experience turning
+          product requirements into fast, accessible, standards-compliant
+          web applications. I care about the details that most users never
+          consciously notice &mdash; correct heading order, visible focus
+          states, forms that make sense to a screen reader &mdash; because
+          those details decide who can actually use what I build.
+        </p>
+        <p>
+          Before development, I studied information systems and spent two
+          years in QA, which is where the habit of testing with a keyboard
+          before a mouse first started. That habit has stuck.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--ink" aria-labelledby="experience-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Track record</p>
+        <h2 id="experience-heading">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <time datetime="2023">2023 &mdash; Present</time>
+            <h3>Senior Front-End Engineer, Northwind Systems</h3>
+            <p>
+              Lead accessibility remediation across the flagship analytics
+              product, bringing it from a 61 to a 98 Lighthouse
+              accessibility score and training two other teams on
+              WCAG 2.2 practices.
+            </p>
+          </li>
+          <li>
+            <time datetime="2020">2020 &mdash; 2023</time>
+            <h3>Full-Stack Developer, Harbor Digital</h3>
+            <p>
+              Built and shipped a booking platform end-to-end, from
+              Node.js APIs to an accessible React front end, used by over
+              40,000 customers per season.
+            </p>
+          </li>
+          <li>
+            <time datetime="2019">2019 &mdash; 2020</time>
+            <h3>QA Engineer, Fieldnote Software</h3>
+            <p>
+              Wrote automated and manual test suites, including the
+              team's first keyboard-navigation and screen-reader test
+              checklist.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Toolkit</p>
+        <h2 id="skills-heading">Skills &amp; tools</h2>
+        <ul class="skills-grid">
+          <li>
+            <strong>Languages</strong>
+            HTML5, CSS3, JavaScript (ES2023), TypeScript, Python
+          </li>
+          <li>
+            <strong>Front end</strong>
+            React, Next.js, semantic HTML, ARIA authoring practices
+          </li>
+          <li>
+            <strong>Back end</strong>
+            Node.js, Express, REST &amp; GraphQL APIs, PostgreSQL
+          </li>
+          <li>
+            <strong>Accessibility</strong>
+            WCAG 2.2 AA/AAA audits, NVDA/VoiceOver testing, axe DevTools
+          </li>
+          <li>
+            <strong>Tooling</strong>
+            Git, Vite, Storybook, Lighthouse CI, Figma
+          </li>
+          <li>
+            <strong>Practices</strong>
+            Test-driven development, design systems, code review
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="wrapper">
+        <h2 id="cta-heading">Want the full picture?</h2>
+        <p>Download a plain-text summary or get in touch directly.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="assets/alex-rivera-resume.pdf">Download resume (PDF)</a>
+          <a class="btn" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper site-footer__inner">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. Built with semantic HTML5.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></li>
+          <li><a href="https://github.com/alexrivera">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Alex Rivera, Full-Stack Developer</title>
+  <meta name="description" content="Get in touch with Alex Rivera about full-stack development or accessibility consulting projects. Accessible contact form with email and social links." />
+  <meta name="author" content="Alex Rivera" />
+  <link rel="canonical" href="https://www.alexrivera.dev/contact.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Alex Rivera" />
+  <meta property="og:description" content="Get in touch about full-stack development or accessibility consulting projects." />
+  <meta property="og:url" content="https://www.alexrivera.dev/contact.html" />
+  <meta property="og:image" content="https://www.alexrivera.dev/assets/og-cover.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact — Alex Rivera" />
+  <meta name="twitter:description" content="Get in touch about full-stack development or accessibility consulting projects." />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper site-header__inner">
+      <a class="brand" href="index.html">
+        Alex Rivera <span class="brand__mark">DEV</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Get in touch</p>
+        <h1 id="contact-heading">Let's talk about your project</h1>
+        <p class="hero__lede">
+          Every field below is labeled, keyboard-navigable, and announced
+          to screen readers. Fill in the form or reach out directly using
+          the details alongside it.
+        </p>
+
+        <div class="contact-layout">
+          <div>
+            <form id="contact-form" novalidate>
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+                data-visible="false"
+              ></div>
+
+              <fieldset style="border: none; padding: 0; margin: 0;">
+                <legend class="visually-hidden">Contact details</legend>
+
+                <div class="form-field">
+                  <label for="name">
+                    Full name <span class="required-flag" aria-hidden="true">*</span>
+                    <span class="visually-hidden">(required)</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    aria-required="true"
+                    aria-describedby="name-error"
+                  />
+                  <p class="error-message" id="name-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">
+                    Email address <span class="required-flag" aria-hidden="true">*</span>
+                    <span class="visually-hidden">(required)</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                    aria-describedby="email-hint email-error"
+                  />
+                  <p class="hint" id="email-hint">We'll only use this to reply to your message.</p>
+                  <p class="error-message" id="email-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="subject">
+                    Subject <span class="required-flag" aria-hidden="true">*</span>
+                    <span class="visually-hidden">(required)</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    required
+                    aria-required="true"
+                    aria-describedby="subject-error"
+                  />
+                  <p class="error-message" id="subject-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">
+                    Message <span class="required-flag" aria-hidden="true">*</span>
+                    <span class="visually-hidden">(required)</span>
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    aria-required="true"
+                    aria-describedby="message-hint message-error"
+                  ></textarea>
+                  <p class="hint" id="message-hint">Briefly describe your project, timeline, and budget if known.</p>
+                  <p class="error-message" id="message-error" role="alert"></p>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="btn btn--solid">Send message</button>
+            </form>
+          </div>
+
+          <aside aria-labelledby="other-ways-heading">
+            <h2 id="other-ways-heading">Other ways to reach me</h2>
+            <dl class="contact-info">
+              <li>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></dd>
+              </li>
+              <li>
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/alexrivera">github.com/alexrivera</a></dd>
+              </li>
+              <li>
+                <dt>LinkedIn</dt>
+                <dd><a href="https://www.linkedin.com/in/alexrivera">linkedin.com/in/alexrivera</a></dd>
+              </li>
+              <li>
+                <dt>Response time</dt>
+                <dd>Within two business days</dd>
+              </li>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper site-footer__inner">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. Built with semantic HTML5.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="mailto:hello@alexrivera.dev">hello@alexrivera.dev</a></li>
+          <li><a href="https://github.com/alexrivera">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/alexrivera">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
